@@ -1,3 +1,5 @@
+## NOTE: I Will change to using LevelTags in the very near future, so maybe hold of on focusing on compatibility at the moment
+
 Brief tutorial about how you can add support for your custom moon.  
 This mod reads the PlanetPrefab slot in your SelectableLevel and then replaces it with the corresponding Prefab. Here is a list for all the currently available presets:
 - Moon1 - [Wasteland](https://github.com/sfDesat/Celestial-Tint/blob/main/Screenshots/Wasteland.jpg)
