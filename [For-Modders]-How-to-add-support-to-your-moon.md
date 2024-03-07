@@ -1,0 +1,7 @@
+Brief tutorial about how you can add support for your custom moon.
+This mod reads the PlanetPrefab slot in your SelectableLevel and then replaces it with the corresponding Prefab. Here is a tabel for all the currently available presets:
+- Moon1 - [Wasteland](https://github.com/sfDesat/Celestial-Tint/blob/main/Screenshots/Wasteland.jpg)
+- Moon2 - [Grown](https://github.com/sfDesat/Celestial-Tint/blob/main/Screenshots/Grown.jpg)
+- Moon3 - [Frozen](https://github.com/sfDesat/Celestial-Tint/blob/main/Screenshots/Frozen.jpg)
+
+I will add more presets as time goes on. If you want me to add a custom preset for your moon please ask! [Discord](https://discord.com/channels/1168655651455639582/1198736199297286196).
