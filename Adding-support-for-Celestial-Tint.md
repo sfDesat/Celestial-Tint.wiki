@@ -10,7 +10,8 @@ Celestial Tint uses the LevelTags system from LethalLevelLoader. It will read th
 - Company
 - Desert
 - Ocean  
-- Mountain
+- Rocky
+- Vulcanic
 >[!Note]
 >More tags will be added over time and the visuals are subject to change.
 ### Preview images
@@ -32,5 +33,8 @@ Tag: *Desert*
 ![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Ocean.png "Ocean")
 Tag: *Ocean*
   
-![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Mountain.png "Mountain")
-Tag: *Mountain*
+![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Rocky.png "Rocky")
+Tag: *Rocky*
+  
+![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Vulcanic.png "Vulcanic")
+Tag: *Vulcanic* [Subject to change]
