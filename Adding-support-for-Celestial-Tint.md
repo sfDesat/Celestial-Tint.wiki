@@ -19,16 +19,16 @@ Celestial Tint uses the LevelTags system from LethalLevelLoader. It will read th
 Tag: *Wasteland*  
   
 ![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Forest.png "Forest")
-Tag: *Forest* [Subject to change]
+Tag: *Valley* [Legacy tag: _Forest_]
   
 ![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Snow.png "Snow")
-Tag: *Snow*
+Tag: *Tundra* [Legacy tag: _Snow_]
   
 ![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Company.png "Company")
 Tag: *Company*
   
 ![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Desert.png "Desert")
-Tag: *Desert*
+Tag: *Canyon* [Legacy tag: _Desert_]
   
 ![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Ocean.png "Ocean")
 Tag: *Ocean*
