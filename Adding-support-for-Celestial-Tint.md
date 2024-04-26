@@ -5,10 +5,10 @@ Celestial Tint uses the LevelTags system from LethalLevelLoader. It will read th
 > If no tags are added to your moon, Celestial Tint will fallback to reading what is in your PlanetPrefab and apply either *Wasteland*, *Forest* or *Snow*.
 ### Supported Tags
 - Wasteland
-- Forest
-- Snow
+- Valley
+- Tundra
 - Company
-- Desert
+- Canyon
 - Ocean  
 - Rocky
 - Volcanic
