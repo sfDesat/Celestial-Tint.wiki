@@ -12,6 +12,7 @@ Celestial Tint uses the LevelTags system from LethalLevelLoader. It will read th
 - Ocean  
 - Rocky
 - Volcanic
+- Argon
 >[!Note]
 >More tags will be added over time and the visuals are subject to change.
 ### Preview images
@@ -38,3 +39,6 @@ Tag: *Rocky*
   
 ![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Volcanic.png "Volcanic")
 Tag: *Volcanic* [Subject to change]
+  
+![Screenshot_1](https://raw.githubusercontent.com/sfDesat/Celestial-Tint/main/Screenshots/Argon.png "Argon")
+Tag: *Argon*
