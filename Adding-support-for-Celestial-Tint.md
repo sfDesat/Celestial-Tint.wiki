@@ -1,8 +1,8 @@
 This will be a brief tutorial on how to add support for your custom moon.  
   
-Celestial Tint uses the LevelTags system from LethalLevelLoader. It will read the first compatible tag in the LevelTags field. To change the planet preview that is seen from orbit, simply open your ExtendedLevel and change the first tag under LevelTags to the desired tag.  
+Celestial Tint uses the ContentTags system from LethalLevelLoader. It will read the first ContentTag it finds in the list. To change the planet preview that is seen from orbit, simply open your ExtendedLevel and change what tag comes first under ContentTags.  
 > [!Warning]
-> If no tags are added to your moon, Celestial Tint will fallback to reading what is in your PlanetPrefab and apply either *Wasteland*, *Forest* or *Snow*.
+> If no tags are added to your moon, Celestial Tint will fallback to reading what is in your PlanetPrefab and apply either *Wasteland*, *Valley* or *Tundra*.
 ### Supported Tags
 - Wasteland
 - Valley
